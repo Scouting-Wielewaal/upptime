@@ -6,10 +6,10 @@
     "slug": "scouting-wielewaal",
     "status": "down",
     "uptime": "99.63%",
-    "uptimeDay": "86.99%",
-    "uptimeWeek": "98.14%",
-    "uptimeMonth": "99.57%",
-    "uptimeYear": "98.30%",
+    "uptimeDay": "82.92%",
+    "uptimeWeek": "97.56%",
+    "uptimeMonth": "99.44%",
+    "uptimeYear": "98.29%",
     "time": 1023,
     "timeDay": 1090,
     "timeWeek": 1227,
@@ -69,7 +69,7 @@
       "2026-10-22": 752,
       "2026-10-21": 699,
       "2026-12-17": 187,
-      "2026-12-18": 0
+      "2026-12-18": 59
     }
   }
 ]
