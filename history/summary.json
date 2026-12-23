@@ -4,7 +4,7 @@
     "url": "https://www.wielewaalgroep.nl",
     "icon": "https://icons.duckduckgo.com/ip3/www.wielewaalgroep.nl.ico",
     "slug": "scouting-wielewaal",
-    "status": "up",
+    "status": "down",
     "uptime": "99.58%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "85.56%",
@@ -12,7 +12,7 @@
     "uptimeYear": "98.06%",
     "time": 1026,
     "timeDay": 924,
-    "timeWeek": 1065,
+    "timeWeek": 1042,
     "timeMonth": 1164,
     "timeYear": 1056,
     "dailyMinutesDown": {
