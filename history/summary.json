@@ -4,16 +4,16 @@
     "url": "https://www.wielewaalgroep.nl",
     "icon": "https://icons.duckduckgo.com/ip3/www.wielewaalgroep.nl.ico",
     "slug": "scouting-wielewaal",
-    "status": "down",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "86.54%",
-    "uptimeMonth": "92.00%",
-    "uptimeYear": "97.69%",
-    "time": 1032,
-    "timeDay": 1310,
-    "timeWeek": 1168,
-    "timeMonth": 1151,
+    "uptimeDay": "96.99%",
+    "uptimeWeek": "86.11%",
+    "uptimeMonth": "91.90%",
+    "uptimeYear": "97.68%",
+    "time": 1033,
+    "timeDay": 1067,
+    "timeWeek": 1172,
+    "timeMonth": 1143,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-01-12": 22,
@@ -76,7 +76,8 @@
       "2026-12-26": 21,
       "2026-12-28": 635,
       "2026-12-30": 486,
-      "2026-12-29": 91
+      "2026-12-29": 91,
+      "2027-01-02": 43
     }
   }
 ]
